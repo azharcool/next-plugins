@@ -1,0 +1,2 @@
+export { default } from "../../../../plugins/my-nextjs-plugin/pages/hello"
+console.info("[Plugin] 'hello' from my-nextjs-plugin");

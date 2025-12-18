@@ -1,0 +1,2 @@
+export { default } from "../../../../plugins/base/components/header"
+console.info("[Plugin Component] 'header' from base");

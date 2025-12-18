@@ -1,0 +1,2 @@
+export { default } from "../../../../plugins/etna/components/header"
+console.info("[Plugin Component] 'header' from etna");

@@ -1,0 +1,2 @@
+export { default } from "../../../../plugins/my-nextjs-plugin/components/buttonCounter"
+console.info("[Plugin Component] 'buttonCounter' from my-nextjs-plugin");
